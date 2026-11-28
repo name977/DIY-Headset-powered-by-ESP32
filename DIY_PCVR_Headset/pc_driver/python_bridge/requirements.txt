@@ -1,0 +1,4 @@
+# DIY PCVR Python Bridge Dependencies
+pyserial>=3.5
+openvr>=1.0.0; sys_platform == "win32"  # Optional, Windows only
+numpy>=1.21.0  # For calibration tool

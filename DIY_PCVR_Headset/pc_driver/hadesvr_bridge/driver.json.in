@@ -1,0 +1,17 @@
+{
+    "driver_path": "diy_pcv",
+    "driver_version": "@PROJECT_VERSION@",
+    "driver_name": "DIY PCVR Driver",
+    "driver_description": "DIY PCVR Headset and Controller Driver for SteamVR",
+    "driver_author": "DIY PCVR Project",
+    "driver_url": "https://github.com/diy-pcv/diy-pcvr-headset",
+    "enabled": true,
+    "settings": {
+        "hmd_serial": "DIY_HMD_001",
+        "left_controller_serial": "DIY_CTRL_L_001",
+        "right_controller_serial": "DIY_CTRL_R_001",
+        "auto_recenter": true,
+        "position_tracking": "optical",
+        "update_rate_hz": 500
+    }
+}
