@@ -4,7 +4,7 @@
 
 ```
                     ESP32-S3-DevKitC-1
-                   ┌─────────────────────┐
+                  ┌─────────────────────┐
          3V3 ─────│●                   ●│───── GND
            EN ────│                     │───── GND
         GPIO0 ────│                     │───── TX0 (USB CDC)
@@ -21,7 +21,7 @@
        GPIO11 ────│                     │───── GPIO11 (Display CS)
        GPIO12 ────│                     │───── GPIO10 (Display RST)
        GPIO13 ────│                     │───── GPIO9  (Display BL)
-                   └─────────────────────┘
+                  └─────────────────────┘
 ```
 
 ## BNO085 IMU - SPI Connection (Recommended for 500Hz)
